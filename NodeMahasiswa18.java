@@ -1,3 +1,4 @@
+
 public class NodeMahasiswa18 {
     Mahasiswa18 data;
     NodeMahasiswa18 next;
